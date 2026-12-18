@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1080" viewBox="0 0 1600 1080" role="img">
+<title>AI 工作台的 SSH 远程开发</title>
+<desc>工作台连上了新机器，Git 身份、仓库访问权限和代理设置仍需单独配置。</desc>
+<defs>
+<marker id="m215FD2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#215FD2"/>
+</marker>
+<marker id="m7352BA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#7352BA"/>
+</marker>
+<marker id="m007D71" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#007D71"/>
+</marker>
+<marker id="m516B87" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#516B87"/>
+</marker>
+<marker id="m18324F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#18324F"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1600" height="1080" rx="0" fill="#F5F8FC" stroke="none" stroke-width="1.7"/>
+<rect x="56" y="42" width="66" height="61" rx="16" fill="#18324F" stroke="none" stroke-width="1.7"/>
+<g transform="translate(67 51) scale(1.8333333333333333)">
+<path d="M5 7l5 5-5 5M12 17h7" fill="none" stroke="#93F4DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="145" y="89" fill="#18324F" font-size="46" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">AI 工作台的 SSH 远程开发</text>
+<text x="58" y="148" fill="#516B87" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">工作台连上了新机器，Git 身份、仓库访问权限和代理设置仍需单独配置。</text>
+<rect x="1393" y="48" width="151" height="51" rx="26" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<circle cx="1417" cy="74" r="6.5" fill="#B35511"/>
+<text x="1435" y="81" fill="#B35511" font-size="21" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">新开发机</text>
+<rect x="1248" y="48" width="131" height="51" rx="26" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<circle cx="1272" cy="74" r="6.5" fill="#007D71"/>
+<text x="1290" y="81" fill="#007D71" font-size="21" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">主力机</text>
+<path d="M56 1007H1544" fill="none" stroke="#CEDEEF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="58" y="1051" fill="#18324F" font-size="23" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">Hobo</text>
+<text x="143" y="1051" fill="#687F98" font-size="19" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">/   远程开发</text>
+<text x="1542" y="1051" fill="#18324F" font-size="20" font-weight="600" text-anchor="end" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">01   /   04</text>
+<rect x="1280" y="1040" width="21" height="5" rx="2.5" fill="#215FD2" stroke="none" stroke-width="1.7"/>
+<rect x="1309" y="1040" width="21" height="5" rx="2.5" fill="#CEDEEF" stroke="none" stroke-width="1.7"/>
+<rect x="1338" y="1040" width="21" height="5" rx="2.5" fill="#CEDEEF" stroke="none" stroke-width="1.7"/>
+<rect x="1367" y="1040" width="21" height="5" rx="2.5" fill="#CEDEEF" stroke="none" stroke-width="1.7"/>
+<rect x="48" y="192" width="1504" height="511" rx="30" fill="#E9F0F9" stroke="#D6E3F2" stroke-width="1.7"/>
+<rect x="80" y="224" width="569" height="447" rx="19" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<rect x="951" y="224" width="569" height="447" rx="19" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<rect x="109" y="252" width="62" height="62" rx="16.12" fill="#EAF2FF" stroke="none" stroke-width="1.7"/>
+<g transform="translate(121.09 264.09) scale(1.5758333333333334)">
+<path d="M4 3h16q2 0 2 2v11q0 2-2 2H4q-2 0-2-2V5q0-2 2-2M12 18v3M8 21h8M6 8l3 3-3 3M12 14h4" fill="none" stroke="#215FD2" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="190" y="294" fill="#18324F" font-size="31" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">主力机</text>
+<rect x="980" y="252" width="62" height="62" rx="16.12" fill="#EAF2FF" stroke="none" stroke-width="1.7"/>
+<g transform="translate(992.09 264.09) scale(1.5758333333333334)">
+<path d="M4 3h16a2 2 0 012 2v3a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2ZM4 14h16a2 2 0 012 2v3a2 2 0 01-2 2H4a2 2 0 01-2-2v-3a2 2 0 012-2ZM6 6.5h.3M6 17.5h.3M15 6.5h3M15 17.5h3" fill="none" stroke="#215FD2" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1061" y="294" fill="#18324F" font-size="31" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">远程开发机</text>
+<image x="118" y="335" width="56" height="56" xlink:href="data:image/svg+xml;base64,PHN2ZyBoZWlnaHQ9IjY0IiBzdHlsZT0iZmxleDpub25lO2xpbmUtaGVpZ2h0OjEiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjY0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0aXRsZT5Db2RleDwvdGl0bGU+PHBhdGggZD0iTTE5LjUwMyAwSDQuNDk2QTQuNDk2IDQuNDk2IDAgMDAwIDQuNDk2djE1LjAwN0E0LjQ5NiA0LjQ5NiAwIDAwNC40OTYgMjRoMTUuMDA3QTQuNDk2IDQuNDk2IDAgMDAyNCAxOS41MDNWNC40OTZBNC40OTYgNC40OTYgMCAwMDE5LjUwMyAweiIgZmlsbD0iI2ZmZiI+PC9wYXRoPjxwYXRoIGQ9Ik05LjA2NCAzLjM0NGE0LjU3OCA0LjU3OCAwIDAxMi4yODUtLjMxMmMxIC4xMTUgMS44OTEuNTQgMi42NzMgMS4yNzUuMDEuMDEuMDI0LjAxNy4wMzcuMDIxYS4wOS4wOSAwIDAwLjA0MyAwIDQuNTUgNC41NSAwIDAxMy4wNDYuMjc1bC4wNDcuMDIyLjExNi4wNTdhNC41ODEgNC41ODEgMCAwMTIuMTg4IDIuMzk5Yy4yMDkuNTEuMzEzIDEuMDQxLjMxNSAxLjU5NWE0LjI0IDQuMjQgMCAwMS0uMTM0IDEuMjIzLjEyMy4xMjMgMCAwMC4wMy4xMTVjLjU5NC42MDcuOTg4IDEuMzMgMS4xODMgMi4xNy4yODkgMS40MjUtLjAwNyAyLjcxLS44ODcgMy44NTRsLS4xMzYuMTY2YTQuNTQ4IDQuNTQ4IDAgMDEtMi4yMDEgMS4zODguMTIzLjEyMyAwIDAwLS4wODEuMDc2Yy0uMTkxLjU1MS0uMzgzIDEuMDIzLS43NCAxLjQ5NC0uOSAxLjE4Ny0yLjIyMiAxLjg0Ni0zLjcxMSAxLjgzOC0xLjE4Ny0uMDA2LTIuMjM5LS40NC0zLjE1Ny0xLjMwMmEuMTA3LjEwNyAwIDAwLS4xMDUtLjAyNGMtLjM4OC4xMjUtLjc4LjE0My0xLjIwNC4xMzhhNC40NDEgNC40NDEgMCAwMS0xLjk0NS0uNDY2IDQuNTQ0IDQuNTQ0IDAgMDEtMS42MS0xLjMzNWMtLjE1Mi0uMjAyLS4zMDMtLjM5Mi0uNDE0LS42MTdhNS44MSA1LjgxIDAgMDEtLjM3LS45NjEgNC41ODIgNC41ODIgMCAwMS0uMDE0LTIuMjk4LjEyNC4xMjQgMCAwMC4wMDYtLjA1Ni4wODUuMDg1IDAgMDAtLjAyNy0uMDQ4IDQuNDY3IDQuNDY3IDAgMDEtMS4wMzQtMS42NTEgMy44OTYgMy44OTYgMCAwMS0uMjUxLTEuMTkyIDUuMTg5IDUuMTg5IDAgMDEuMTQxLTEuNmMuMzM3LTEuMTEyLjk4Mi0xLjk4NSAxLjkzMy0yLjYxOC4yMTItLjE0MS40MTMtLjI1MS42MDEtLjMzLjIxNS0uMDg5LjQzLS4xNjQuNjQ2LS4yMjdhLjA5OC4wOTggMCAwMC4wNjUtLjA2NiA0LjUxIDQuNTEgMCAwMS44MjktMS42MTUgNC41MzUgNC41MzUgMCAwMTEuODM3LTEuMzg4em0zLjQ4MiAxMC41NjVhLjYzNy42MzcgMCAwMDAgMS4yNzJoMy42MzZhLjYzNy42MzcgMCAxMDAtMS4yNzJoLTMuNjM2ek04LjQ2MiA5LjIzYS42MzcuNjM3IDAgMDAtMS4xMDYuNjMxbDEuMjcyIDIuMjI0LTEuMjY2IDIuMTM2YS42MzYuNjM2IDAgMTAxLjA5NS42NDlsMS40NTQtMi40NTVhLjYzNi42MzYgMCAwMC4wMDUtLjY0TDguNDYyIDkuMjN6IiBmaWxsPSJ1cmwoI2xvYmUtaWNvbnMtY29kZXgtX1JfMF8pIj48L3BhdGg+PGRlZnM+PGxpbmVhckdyYWRpZW50IGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiBpZD0ibG9iZS1pY29ucy1jb2RleC1fUl8wXyIgeDE9IjEyIiB4Mj0iMTIiIHkxPSIzIiB5Mj0iMjEiPjxzdG9wIHN0b3AtY29sb3I9IiNCMUE3RkYiPjwvc3RvcD48c3RvcCBvZmZzZXQ9Ii41IiBzdG9wLWNvbG9yPSIjN0E5REZGIj48L3N0b3A+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMzk0MUZGIj48L3N0b3A+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PC9zdmc+"/>
+<text x="190" y="373" fill="#18324F" font-size="28" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">Codex</text>
+<image x="335" y="335" width="56" height="56" xlink:href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzU0Ml8zMzcwKSI+CjxyZWN0IHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjIwIiBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXJfNTQyXzMzNzApIi8+CjxnIGZpbHRlcj0idXJsKCNmaWx0ZXIwX2ZfNTQyXzMzNzApIj4KPGNpcmNsZSBjeD0iMzEuMzQxMSIgY3k9IjQzLjYxODMiIHI9IjEyLjg3MDQiIGZpbGw9IiNGRkUzNTUiIGZpbGwtb3BhY2l0eT0iMC40OSIgc3R5bGU9ImZpbGw6I0ZGRTM1NTtmaWxsOmNvbG9yKGRpc3BsYXktcDMgMS4wMDAwIDAuODg5MSAwLjMzNDgpO2ZpbGwtb3BhY2l0eTowLjQ5OyIvPgo8L2c+CjxwYXRoIGQ9Ik0yOC41OTMxIDMuMTI3NjJDMjguOTg1MyAyLjc3NTg1IDI5LjAwOTEgMi43NjIyNiAyOS4yOTY4IDIuNzQ0OTlDMjkuNzYyOCAyLjcxMDk2IDMwLjE4OTQgMi45MzQ4OCAzMC45MTYgMy41OTYzNEMzMi42MTMyIDUuMTM4NzUgMzQuOTc2OSA4LjMwOTA0IDM2LjQ0NjIgMTEuMDE2OEwzNy4wMTM4IDEyLjA2ODJMMzcuODE1NiAxMi40NjY4QzM4LjU4OTYgMTIuODU3OSAzOS44NTkzIDEzLjY1OTMgNDAuMzg5OCAxNC4wODk1QzQwLjYyOTcgMTQuMjg3OCA0MC42NjM4IDE0LjI5MjUgNDAuOTEzMyAxNC4xOTU0QzQyLjAzODggMTMuNzU3MiA0My42NTA2IDE0LjMzODIgNDUuMDcyNyAxNS43MDI0QzQ2LjM1MjkgMTYuOTI5NCA0Ny41Nzk0IDE5LjAyNiA0OC4wNDkxIDIwLjc3NTdDNDguMTE3NyAyMS4wNTc0IDQ4LjIwODcgMjEuNjYyOCA0OC4yNDE5IDIyLjExMzRDNDguMzQ5IDIzLjY5NjQgNDcuODQxNCAyNC45NjA4IDQ2Ljg2MzcgMjUuNTMzMUM0Ni42NjQgMjUuNjQ4NCA0Ni42NTA1IDI1LjY3OTUgNDYuNjU2MSAyNi4xNzc0QzQ2LjcwMTEgMjguNTQ4MSA0Ni4wNjIxIDMwLjkxNDQgNDQuNzc4NSAzMy4yMjIxQzQzLjMyOTMgMzUuODEzMyA0MC43NDg5IDM4LjQ5NDUgMzcuMjU2NiA0MS4wMTk5QzM1LjM4MTMgNDIuMzg0NiAzMC45NDQ1IDQ0Ljk3MDEgMjguOTM4MiA0NS44Nzc4QzI0LjEzMjQgNDguMDQxNCAyMC4yNzk0IDQ4Ljg3MDkgMTYuOTMyOSA0OC40NjA5QzE0LjkzNjggNDguMjE5IDEyLjY3NjkgNDcuNDQgMTEuMzQgNDYuNTM1NUMxMC45ODg1IDQ2LjI5MjUgMTAuOTMyNSA0Ni4yNzc0IDEwLjY2MzcgNDYuMzU0M0M5LjIzMjcgNDYuNzY1MSA3LjM1ODY3IDQ1LjkyMDcgNS43NjY1OSA0NC4xNTM1QzUuMTMxNjUgNDMuNDQ3MSA0LjEwNjUgNDEuNzEyNyAzLjc3NDA0IDQwLjc4NDNDMy4wMDU0IDM4LjYxMTggMy4xNTg1MiAzNi42NTA2IDQuMTgyMzYgMzUuNDc5OUM0LjQ0NjcxIDM1LjE3ODUgNC40NTUxMSAzNS4xNjU4IDQuMzk3MzUgMzQuNjU4OUM0LjMwMTk1IDMzLjgyODkgNC4yNTgzNyAzMi42MDA4IDQuMzAxOTIgMzEuODA4TDQuMzM2NjYgMzEuMDY3NEwzLjIyNTAyIDI5LjEwMUMxLjUwMzMgMjYuMDM3NSAwLjQwOTMyNSAyMy40NjQ1IC0wLjAxMjU2MyAyMS40OTkyQy0wLjIzNTIxOSAyMC40MjE4IC0wLjIyMTE5MyAxOS45NDM2IDAuMDUyMjE4NiAxOS41ODk5QzAuMjE4NzEgMTkuMzc2MyAwLjc2NDkyOCAxOS4xNTQ1IDEuNDIzMjIgMTkuMDMyOUMzLjA4MDQxIDE4Ljc0MiA2LjY5NDY2IDE5LjAwNTYgMTAuNzE1NSAxOS43MTU1TDExLjEzMjkgMTkuNzg4TDEyLjA1MTEgMTguOTc2QzEzLjU3NDcgMTcuNjI2NCAxNC41ODcgMTYuODY5NiAxNi40NTMxIDE1LjcwNkMxOC4zOTgxIDE0LjQ4OTEgMjAuNTkyOSAxMy40ODc3IDIzLjA2NDggMTIuNjk1TDIzLjg1NzcgMTIuNDQxNEwyNC4yOTM5IDExLjI5NjRDMjUuODU0NyA3LjE3NjE1IDI3LjQ1MzMgNC4xMzg0NCAyOC41OTMxIDMuMTI3NjJaTTE1LjUxODIgMjQuMjQzQzEzLjc1NDIgMjUuMjYxNSAxMi44NzE4IDI1Ljc3MDYgMTIuMjIzNiAyNi4zNDEzQzkuNTk4OTMgMjguNjUyNiA4LjYxODExIDMyLjMxMzQgOS43MzU0NSAzNS42Mjc0QzEwLjAxMTQgMzYuNDQ1NyAxMC41MjAxIDM3LjMyODMgMTEuNTM4NiAzOS4wOTIzQzEyLjU1NzEgNDAuODU2NCAxMy4wNjcxIDQxLjczODMgMTMuNjM3OCA0Mi4zODY0QzE1Ljk0OTEgNDUuMDExMiAxOS42MTAzIDQ1Ljk5MjkgMjIuOTI0MyA0NC44NzU1QzIzLjc0MjYgNDQuNTk5NSAyNC42MjQ5IDQ0LjA4OTkgMjYuMzg4OCA0My4wNzE0TDM2LjUzNzUgMzcuMjEyMUMzOC4zMDE2IDM2LjE5MzYgMzkuMTg0IDM1LjY4NDUgMzkuODMyMSAzNS4xMTM3QzQyLjQ1NjggMzIuODAyNCA0My40MzczIDI5LjE0MDkgNDIuMzE5OCAyNS44MjY5QzQyLjA0MzggMjUuMDA4NiA0MS41MzQyIDI0LjEyNjQgNDAuNTE1OCAyMi4zNjI0QzM5LjQ5NzMgMjAuNTk4MyAzOC45ODgyIDE5LjcxNTkgMzguNDE3NSAxOS4wNjc4QzM2LjEwNjIgMTYuNDQzMiAzMi40NDU0IDE1LjQ2MjIgMjkuMTMxNCAxNi41Nzk2QzI4LjMxMzEgMTYuODU1NiAyNy40MzEgMTcuMzY1MSAyNS42NjY5IDE4LjM4MzZMMTUuNTE4MiAyNC4yNDNaIiBmaWxsPSJ1cmwoI3BhaW50MV9saW5lYXJfNTQyXzMzNzApIi8+CjxyZWN0IHg9IjE2LjQ5NjEiIHk9IjMxLjMzNDQiIHdpZHRoPSI0LjAwOTA0IiBoZWlnaHQ9IjguMzI2NDYiIHJ4PSIyLjAwNDUyIiB0cmFuc2Zvcm09InJvdGF0ZSgtMzAgMTYuNDk2MSAzMS4zMzQ0KSIgZmlsbD0id2hpdGUiIHN0eWxlPSJmaWxsOndoaXRlO2ZpbGwtb3BhY2l0eToxOyIvPgo8cmVjdCB4PSIyNy4zMTI1IiB5PSIyNS4wODk0IiB3aWR0aD0iNC4wMDkwNCIgaGVpZ2h0PSI4LjMyNjQ2IiByeD0iMi4wMDQ1MiIgdHJhbnNmb3JtPSJyb3RhdGUoLTMwIDI3LjMxMjUgMjUuMDg5NCkiIGZpbGw9IndoaXRlIiBzdHlsZT0iZmlsbDp3aGl0ZTtmaWxsLW9wYWNpdHk6MTsiLz4KPC9nPgo8ZGVmcz4KPGZpbHRlciBpZD0iZmlsdGVyMF9mXzU0Ml8zMzcwIiB4PSI3LjQ3MDMzIiB5PSIxOS43NDc1IiB3aWR0aD0iNDcuNzQyIiBoZWlnaHQ9IjQ3Ljc0MTYiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIj4KPGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz4KPGZlQmxlbmQgbW9kZT0ibm9ybWFsIiBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz4KPGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iNS41MDAxOSIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzU0Ml8zMzcwIi8+CjwvZmlsdGVyPgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MF9saW5lYXJfNTQyXzMzNzAiIHgxPSIyMCIgeTE9IjAiIHgyPSIyMCIgeTI9IjQwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMwRUM4QTkiIHN0eWxlPSJzdG9wLWNvbG9yOiMwRUM4QTk7c3RvcC1jb2xvcjpjb2xvcihkaXNwbGF5LXAzIDAuMDU2NSAwLjc4MzcgMC42NjI1KTtzdG9wLW9wYWNpdHk6MTsiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDFDODg2IiBzdHlsZT0ic3RvcC1jb2xvcjojMDFDODg2O3N0b3AtY29sb3I6Y29sb3IoZGlzcGxheS1wMyAwLjAwMjEgMC43ODU4IDAuNTI0Nik7c3RvcC1vcGFjaXR5OjE7Ii8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQxX2xpbmVhcl81NDJfMzM3MCIgeDE9IjE0LjY2NDIiIHkxPSIxMS4wNzgzIiB4Mj0iMzMuMzc2MiIgeTI9IjQzLjQ4ODUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0id2hpdGUiIHN0b3Atb3BhY2l0eT0iMC44IiBzdHlsZT0ic3RvcC1jb2xvcjp3aGl0ZTtzdG9wLW9wYWNpdHk6MC44OyIvPgo8c3RvcCBvZmZzZXQ9IjAuNDM3Njg5IiBzdG9wLWNvbG9yPSJ3aGl0ZSIgc3R5bGU9InN0b3AtY29sb3I6d2hpdGU7c3RvcC1vcGFjaXR5OjE7Ii8+CjwvbGluZWFyR3JhZGllbnQ+CjxjbGlwUGF0aCBpZD0iY2xpcDBfNTQyXzMzNzAiPgo8cmVjdCB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHJ4PSIyMCIgZmlsbD0id2hpdGUiIHN0eWxlPSJmaWxsOndoaXRlO2ZpbGwtb3BhY2l0eToxOyIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo="/>
+<text x="406" y="373" fill="#18324F" font-size="28" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">WorkBuddy</text>
+<rect x="984" y="342" width="132" height="40" rx="11" fill="#F5F8FC" stroke="none" stroke-width="1.7"/>
+<text x="1050" y="369" fill="#516B87" font-size="22" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">云服务器</text>
+<rect x="1129" y="342" width="156" height="40" rx="11" fill="#F5F8FC" stroke="none" stroke-width="1.7"/>
+<text x="1207" y="369" fill="#516B87" font-size="22" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">家庭服务器</text>
+<rect x="1298" y="342" width="180" height="40" rx="11" fill="#F5F8FC" stroke="none" stroke-width="1.7"/>
+<text x="1388" y="369" fill="#516B87" font-size="22" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">本地虚拟机</text>
+<path d="M112 419h505" fill="none" stroke="#CEDEEF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M983 419h505" fill="none" stroke="#CEDEEF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="132" cy="459" r="13" fill="#007D71"/>
+<g transform="translate(122.5 449.5) scale(0.7916666666666666)">
+<path d="M5 12l4 4L19 6" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="164" y="467" fill="#18324F" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">Git 用户名与邮箱</text>
+<circle cx="1003" cy="459" r="13" fill="#B35511"/>
+<g transform="translate(993.5 449.5) scale(0.7916666666666666)">
+<path d="M12 6v8M12 18v.4" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1035" y="467" fill="#18324F" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">提交代码时缺少作者信息</text>
+<circle cx="132" cy="513" r="13" fill="#007D71"/>
+<g transform="translate(122.5 503.5) scale(0.7916666666666666)">
+<path d="M5 12l4 4L19 6" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="164" y="521" fill="#18324F" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">SSH 仓库认证</text>
+<circle cx="1003" cy="513" r="13" fill="#B35511"/>
+<g transform="translate(993.5 503.5) scale(0.7916666666666666)">
+<path d="M12 6v8M12 18v.4" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1035" y="521" fill="#18324F" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">无法拉取或推送私有仓库</text>
+<circle cx="132" cy="567" r="13" fill="#007D71"/>
+<g transform="translate(122.5 557.5) scale(0.7916666666666666)">
+<path d="M5 12l4 4L19 6" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="164" y="575" fill="#18324F" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">GPG 提交与标签签名</text>
+<circle cx="1003" cy="567" r="13" fill="#B35511"/>
+<g transform="translate(993.5 557.5) scale(0.7916666666666666)">
+<path d="M12 6v8M12 18v.4" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1035" y="575" fill="#18324F" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">无法使用已有密钥签名</text>
+<circle cx="132" cy="621" r="13" fill="#007D71"/>
+<g transform="translate(122.5 611.5) scale(0.7916666666666666)">
+<path d="M5 12l4 4L19 6" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="164" y="629" fill="#18324F" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">本地网络代理</text>
+<circle cx="1003" cy="621" r="13" fill="#B35511"/>
+<g transform="translate(993.5 611.5) scale(0.7916666666666666)">
+<path d="M12 6v8M12 18v.4" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1035" y="629" fill="#18324F" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">部分 AI 服务无法访问</text>
+<circle cx="800" cy="392" r="47" fill="#FFFFFF"/>
+<g transform="translate(775 365) scale(2.0833333333333335)">
+<path d="M7 10V7a5 5 0 0110 0v3M6 10h12a2 2 0 012 2v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8a2 2 0 012-2ZM12 15v2" fill="none" stroke="#215FD2" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M650 457H928" fill="none" stroke="#215FD2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M904 457H950" fill="none" stroke="#215FD2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m215FD2)" />
+<circle cx="650" cy="457" r="6" fill="#215FD2"/>
+<text x="800" y="505" fill="#215FD2" font-size="26" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">SSH 已连接</text>
+<text x="800" y="549" fill="#516B87" font-size="21" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">配置仍留在本机</text>
+<rect x="75" y="774" width="56" height="56" rx="14.56" fill="#FFF1E1" stroke="none" stroke-width="1.7"/>
+<g transform="translate(85.92 784.92) scale(1.4233333333333331)">
+<path d="M9 8h10q2 0 2 2v10q0 2-2 2H9q-2 0-2-2V10q0-2 2-2M3 16V4q0-2 2-2h10" fill="none" stroke="#B35511" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="152" y="792" fill="#18324F" font-size="27" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">重复配置</text>
+<text x="152" y="834" fill="#516B87" font-size="21" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">每加一台机器，都要重新设置。</text>
+<rect x="576" y="774" width="56" height="56" rx="14.56" fill="#FFF1E1" stroke="none" stroke-width="1.7"/>
+<g transform="translate(586.92 784.92) scale(1.4233333333333331)">
+<path d="M14 3a6 6 0 1 1-2 11L5 21H2v-4l7-7a6 6 0 0 1 5-7ZM17 7h.2" fill="none" stroke="#B35511" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="653" y="792" fill="#18324F" font-size="27" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">私钥分散</text>
+<text x="653" y="834" fill="#516B87" font-size="21" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">复制到多台主机，难以安全保管。</text>
+<rect x="1077" y="774" width="56" height="56" rx="14.56" fill="#FFF1E1" stroke="none" stroke-width="1.7"/>
+<g transform="translate(1087.92 784.92) scale(1.4233333333333331)">
+<path d="M3 11a9 9 0 0115-6l3 3M21 3v5h-5M21 13A9 9 0 016 19l-3-3M3 21v-5h5" fill="none" stroke="#B35511" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1154" y="792" fill="#18324F" font-size="27" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">逐台维护</text>
+<text x="1154" y="834" fill="#516B87" font-size="21" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">密钥或邮箱变更后，要逐台更新。</text>
+<rect x="49" y="888" width="1502" height="91" rx="20" fill="#18324F" stroke="none" stroke-width="1.7"/>
+<g transform="translate(82.5 912.5) scale(1.7083333333333333)">
+<path d="M5 7l5 5-5 5M12 17h7" fill="none" stroke="#8BE5CF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="147" y="945" fill="#FFFFFF" font-size="34" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">Hobo</text>
+<path d="M278 914v38" fill="none" stroke="#58728D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="316" y="943" fill="#FFFFFF" font-size="26" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">在主力机上统一管理 Git 配置、身份授权和代理，供多台开发机使用。</text>
+</svg>

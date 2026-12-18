@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1275" viewBox="0 0 1600 1275" role="img">
+<title>Hobo 远程开发方案</title>
+<desc>主力机之间同步加密配置，每台开发机按需使用 Git 身份、签名和网络代理。</desc>
+<defs>
+<marker id="m215FD2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#215FD2"/>
+</marker>
+<marker id="m7352BA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#7352BA"/>
+</marker>
+<marker id="m007D71" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#007D71"/>
+</marker>
+<marker id="m516B87" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#516B87"/>
+</marker>
+<marker id="m18324F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#18324F"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1600" height="1275" rx="0" fill="#F5F8FC" stroke="none" stroke-width="1.7"/>
+<rect x="56" y="42" width="66" height="61" rx="16" fill="#18324F" stroke="none" stroke-width="1.7"/>
+<g transform="translate(67 51) scale(1.8333333333333333)">
+<path d="M5 7l5 5-5 5M12 17h7" fill="none" stroke="#93F4DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="145" y="89" fill="#18324F" font-size="46" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">Hobo 远程开发方案</text>
+<text x="58" y="148" fill="#516B87" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">主力机之间同步加密配置，每台开发机按需使用 Git 身份、签名和网络代理。</text>
+<rect x="1398" y="48" width="146" height="51" rx="26" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<circle cx="1422" cy="74" r="6.5" fill="#007D71"/>
+<text x="1440" y="81" fill="#007D71" font-size="21" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">网络代理</text>
+<rect x="1238" y="48" width="146" height="51" rx="26" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<circle cx="1262" cy="74" r="6.5" fill="#7352BA"/>
+<text x="1280" y="81" fill="#7352BA" font-size="21" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">身份授权</text>
+<rect x="1078" y="48" width="146" height="51" rx="26" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<circle cx="1102" cy="74" r="6.5" fill="#215FD2"/>
+<text x="1120" y="81" fill="#215FD2" font-size="21" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">配置部署</text>
+<path d="M56 1202H1544" fill="none" stroke="#CEDEEF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="58" y="1246" fill="#18324F" font-size="23" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">Hobo</text>
+<text x="143" y="1246" fill="#687F98" font-size="19" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">/   远程开发</text>
+<text x="1542" y="1246" fill="#18324F" font-size="20" font-weight="600" text-anchor="end" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">03   /   04</text>
+<rect x="1280" y="1235" width="21" height="5" rx="2.5" fill="#CEDEEF" stroke="none" stroke-width="1.7"/>
+<rect x="1309" y="1235" width="21" height="5" rx="2.5" fill="#CEDEEF" stroke="none" stroke-width="1.7"/>
+<rect x="1338" y="1235" width="21" height="5" rx="2.5" fill="#215FD2" stroke="none" stroke-width="1.7"/>
+<rect x="1367" y="1235" width="21" height="5" rx="2.5" fill="#CEDEEF" stroke="none" stroke-width="1.7"/>
+<rect x="48" y="190" width="1504" height="386" rx="30" fill="#E9F0F9" stroke="#D6E3F2" stroke-width="1.7"/>
+<rect x="78" y="221" width="421" height="137" rx="19" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<rect x="1101" y="221" width="421" height="137" rx="19" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<rect x="111" y="257" width="64" height="64" rx="16.64" fill="#EAF2FF" stroke="none" stroke-width="1.7"/>
+<g transform="translate(123.48 269.48) scale(1.6266666666666667)">
+<path d="M4 3h16q2 0 2 2v11q0 2-2 2H4q-2 0-2-2V5q0-2 2-2M12 18v3M8 21h8M6 8l3 3-3 3M12 14h4" fill="none" stroke="#215FD2" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<rect x="1134" y="257" width="64" height="64" rx="16.64" fill="#EAF2FF" stroke="none" stroke-width="1.7"/>
+<g transform="translate(1146.48 269.48) scale(1.6266666666666667)">
+<path d="M4 3h16q2 0 2 2v11q0 2-2 2H4q-2 0-2-2V5q0-2 2-2M12 18v3M8 21h8M6 8l3 3-3 3M12 14h4" fill="none" stroke="#215FD2" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="199" y="280" fill="#18324F" font-size="29" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">主力机 A</text>
+<text x="199" y="320" fill="#516B87" font-size="23" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">Windows 工作站</text>
+<text x="1222" y="280" fill="#18324F" font-size="29" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">主力机 B</text>
+<text x="1222" y="320" fill="#516B87" font-size="23" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">macOS 笔记本</text>
+<rect x="616" y="221" width="368" height="137" rx="19" fill="#FFFFFF" stroke="#C8B6F0" stroke-width="1.7"/>
+<rect x="640" y="261" width="54" height="54" rx="14.040000000000001" fill="#F2EEFD" stroke="none" stroke-width="1.7"/>
+<g transform="translate(650.53 271.53) scale(1.3724999999999998)">
+<path d="M7 10V7a5 5 0 0110 0v3M6 10h12a2 2 0 012 2v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8a2 2 0 012-2ZM12 15v2" fill="none" stroke="#7352BA" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="713" y="269" fill="#7352BA" font-size="24" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">GitHub 私有仓库</text>
+<text x="713" y="307" fill="#7352BA" font-size="22" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">identity.age</text>
+<text x="713" y="337" fill="#516B87" font-size="19" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">加密配置快照</text>
+<path d="M501 290H614" fill="none" stroke="#7352BA" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m7352BA)" marker-start="url(#m7352BA)"/>
+<path d="M986 290H1099" fill="none" stroke="#7352BA" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m7352BA)" marker-start="url(#m7352BA)"/>
+<text x="557" y="271" fill="#7352BA" font-size="17" font-weight="500" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">push/pull</text>
+<text x="1043" y="271" fill="#7352BA" font-size="17" font-weight="500" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">push/pull</text>
+<path d="M289 359V413" fill="none" stroke="#215FD2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m215FD2)" />
+<path d="M1311 359V413" fill="none" stroke="#215FD2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m215FD2)" />
+<rect x="78" y="416" width="1444" height="130" rx="20" fill="#18324F" stroke="none" stroke-width="1.7"/>
+<g transform="translate(113 457) scale(1.8333333333333333)">
+<path d="M5 7l5 5-5 5M12 17h7" fill="none" stroke="#96F1D8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="177" y="490" fill="#FFFFFF" font-size="37" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">Hobo</text>
+<text x="331" y="488" fill="#CDE0F5" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">运行在每台主力机上</text>
+<path d="M610 447V515" fill="none" stroke="#436180" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="745" y="474" fill="#FFFFFF" font-size="25" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">采集配置</text>
+<text x="745" y="511" fill="#B3D6F8" font-size="21" font-weight="500" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">collect</text>
+<text x="960" y="474" fill="#FFFFFF" font-size="25" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">首次部署</text>
+<text x="960" y="511" fill="#B3D6F8" font-size="21" font-weight="500" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">deploy</text>
+<text x="1175" y="474" fill="#FFFFFF" font-size="25" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">增量同步</text>
+<text x="1175" y="511" fill="#B3D6F8" font-size="21" font-weight="500" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">sync</text>
+<text x="1390" y="474" fill="#FFFFFF" font-size="25" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">还原配置</text>
+<text x="1390" y="511" fill="#B3D6F8" font-size="21" font-weight="500" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">restore</text>
+<path d="M305 548V619" fill="none" stroke="#215FD2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m215FD2)" />
+<rect x="78" y="622" width="454" height="217" rx="19" fill="#FFFFFF" stroke="#B2CBF7" stroke-width="1.7"/>
+<rect x="108.5" y="649.5" width="51" height="51" rx="13.26" fill="#EAF2FF" stroke="none" stroke-width="1.7"/>
+<g transform="translate(118.445 659.445) scale(1.29625)">
+<path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6" fill="none" stroke="#215FD2" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="179" y="685" fill="#215FD2" font-size="28" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">配置部署</text>
+<text x="109" y="738" fill="#18324F" font-size="23" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">Git 用户名、邮箱、默认分支</text>
+<text x="109" y="775" fill="#18324F" font-size="23" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">签名设置与代理环境变量</text>
+<rect x="104" y="793" width="402" height="32" rx="8" fill="#EAF2FF" stroke="none" stroke-width="1.7"/>
+<text x="305" y="817" fill="#215FD2" font-size="20" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">保存在目标账号下</text>
+<path d="M305 841V885" fill="none" stroke="#215FD2" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m215FD2)" />
+<path d="M800 548V619" fill="none" stroke="#7352BA" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 8" marker-end="url(#m7352BA)" />
+<rect x="573" y="622" width="454" height="217" rx="19" fill="#FFFFFF" stroke="#CCBAF2" stroke-width="1.7"/>
+<rect x="603.5" y="649.5" width="51" height="51" rx="13.26" fill="#F2EEFD" stroke="none" stroke-width="1.7"/>
+<g transform="translate(613.445 659.445) scale(1.29625)">
+<path d="M14 3a6 6 0 1 1-2 11L5 21H2v-4l7-7a6 6 0 0 1 5-7ZM17 7h.2" fill="none" stroke="#7352BA" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="674" y="685" fill="#7352BA" font-size="28" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">身份授权</text>
+<text x="604" y="738" fill="#18324F" font-size="23" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">通过 SSH Agent 访问仓库</text>
+<text x="604" y="775" fill="#18324F" font-size="23" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">通过 GPG Agent 签名</text>
+<rect x="599" y="793" width="402" height="32" rx="8" fill="#F2EEFD" stroke="none" stroke-width="1.7"/>
+<text x="800" y="817" fill="#7352BA" font-size="20" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">按会话授权，退出即结束</text>
+<path d="M800 841V885" fill="none" stroke="#7352BA" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 8" marker-end="url(#m7352BA)" />
+<path d="M1295 548V619" fill="none" stroke="#007D71" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m007D71)" />
+<rect x="1068" y="622" width="454" height="217" rx="19" fill="#FFFFFF" stroke="#93D6C9" stroke-width="1.7"/>
+<rect x="1098.5" y="649.5" width="51" height="51" rx="13.26" fill="#E2F6F2" stroke="none" stroke-width="1.7"/>
+<g transform="translate(1108.445 659.445) scale(1.29625)">
+<path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20" fill="none" stroke="#007D71" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1169" y="685" fill="#007D71" font-size="28" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">网络代理</text>
+<text x="1099" y="738" fill="#18324F" font-size="23" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">复用主力机上的本地代理</text>
+<text x="1099" y="775" fill="#18324F" font-size="23" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">独立维护各台机器的隧道</text>
+<rect x="1094" y="793" width="402" height="32" rx="8" fill="#E2F6F2" stroke="none" stroke-width="1.7"/>
+<text x="1295" y="817" fill="#007D71" font-size="20" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">后台运行，断线自动重连</text>
+<path d="M1295 841V885" fill="none" stroke="#007D71" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m007D71)" />
+<rect x="48" y="887" width="1504" height="286" rx="30" fill="#E9F0F9" stroke="#D6E3F2" stroke-width="1.7"/>
+<text x="90" y="939" fill="#18324F" font-size="28" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">远程开发机</text>
+<text x="271" y="938" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">每台机器可单独选择以上能力</text>
+<rect x="78" y="966" width="454" height="91" rx="19" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<g transform="translate(113 994) scale(1.5)">
+<path d="M6 19h12a4.5 4.5 0 100-9 7 7 0 00-13.5 1A4 4 0 006 19Z" fill="none" stroke="#215FD2" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="172" y="1021" fill="#18324F" font-size="26" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">云服务器</text>
+<text x="496" y="1019" fill="#516B87" font-size="21" font-weight="500" text-anchor="end" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">Ubuntu</text>
+<rect x="573" y="966" width="454" height="91" rx="19" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<g transform="translate(608 994) scale(1.5)">
+<path d="M4 3h16a2 2 0 012 2v3a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2ZM4 14h16a2 2 0 012 2v3a2 2 0 01-2 2H4a2 2 0 01-2-2v-3a2 2 0 012-2ZM6 6.5h.3M6 17.5h.3M15 6.5h3M15 17.5h3" fill="none" stroke="#215FD2" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="667" y="1021" fill="#18324F" font-size="26" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">家庭服务器</text>
+<text x="991" y="1019" fill="#516B87" font-size="21" font-weight="500" text-anchor="end" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">Debian</text>
+<rect x="1068" y="966" width="454" height="91" rx="19" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<g transform="translate(1103 994) scale(1.5)">
+<path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10" fill="none" stroke="#215FD2" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1162" y="1021" fill="#18324F" font-size="26" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">本地虚拟机</text>
+<text x="1486" y="1019" fill="#516B87" font-size="21" font-weight="500" text-anchor="end" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">Fedora</text>
+<circle cx="145" cy="1110" r="13" fill="#007D71"/>
+<g transform="translate(135.5 1100.5) scale(0.7916666666666666)">
+<path d="M5 12l4 4L19 6" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="175" y="1118" fill="#007D71" font-size="23" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">Git 身份已配置</text>
+<circle cx="499" cy="1110" r="13" fill="#007D71"/>
+<g transform="translate(489.5 1100.5) scale(0.7916666666666666)">
+<path d="M5 12l4 4L19 6" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="529" y="1118" fill="#007D71" font-size="23" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">可访问私有仓库</text>
+<circle cx="853" cy="1110" r="13" fill="#007D71"/>
+<g transform="translate(843.5 1100.5) scale(0.7916666666666666)">
+<path d="M5 12l4 4L19 6" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="883" y="1118" fill="#007D71" font-size="23" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">可签名提交与标签</text>
+<circle cx="1207" cy="1110" r="13" fill="#007D71"/>
+<g transform="translate(1197.5 1100.5) scale(0.7916666666666666)">
+<path d="M5 12l4 4L19 6" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1237" y="1118" fill="#007D71" font-size="23" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">可使用本机代理</text>
+<text x="338" y="1246" fill="#687F98" font-size="18" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">开发机无需保存个人私钥。仓库认证与签名需要授权会话，代理需要主力机在线。</text>
+</svg>

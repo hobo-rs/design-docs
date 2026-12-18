@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1460" viewBox="0 0 1600 1460" role="img">
+<title>使用 Hobo 接入远程开发机</title>
+<desc>以一台全新的 Fedora 主机为例，从建立身份库到打开授权会话。</desc>
+<defs>
+<marker id="m215FD2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#215FD2"/>
+</marker>
+<marker id="m7352BA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#7352BA"/>
+</marker>
+<marker id="m007D71" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#007D71"/>
+</marker>
+<marker id="m516B87" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#516B87"/>
+</marker>
+<marker id="m18324F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto-start-reverse">
+<path d="M0 0L10 5 0 10Z" fill="#18324F"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1600" height="1460" rx="0" fill="#F5F8FC" stroke="none" stroke-width="1.7"/>
+<rect x="56" y="42" width="66" height="61" rx="16" fill="#18324F" stroke="none" stroke-width="1.7"/>
+<g transform="translate(67 51) scale(1.8333333333333333)">
+<path d="M5 7l5 5-5 5M12 17h7" fill="none" stroke="#93F4DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="145" y="89" fill="#18324F" font-size="46" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">使用 Hobo 接入远程开发机</text>
+<text x="58" y="148" fill="#516B87" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">以一台全新的 Fedora 主机为例，从建立身份库到打开授权会话。</text>
+<rect x="1388" y="48" width="156" height="51" rx="26" fill="#FFFFFF" stroke="#CEDEEF" stroke-width="1.7"/>
+<circle cx="1412" cy="74" r="6.5" fill="#007D71"/>
+<text x="1430" y="81" fill="#007D71" font-size="21" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">模拟演示</text>
+<path d="M56 1387H1544" fill="none" stroke="#CEDEEF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="58" y="1431" fill="#18324F" font-size="23" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">Hobo</text>
+<text x="143" y="1431" fill="#687F98" font-size="19" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">/   远程开发</text>
+<text x="1542" y="1431" fill="#18324F" font-size="20" font-weight="600" text-anchor="end" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">02   /   04</text>
+<rect x="1280" y="1420" width="21" height="5" rx="2.5" fill="#CEDEEF" stroke="none" stroke-width="1.7"/>
+<rect x="1309" y="1420" width="21" height="5" rx="2.5" fill="#215FD2" stroke="none" stroke-width="1.7"/>
+<rect x="1338" y="1420" width="21" height="5" rx="2.5" fill="#CEDEEF" stroke="none" stroke-width="1.7"/>
+<rect x="1367" y="1420" width="21" height="5" rx="2.5" fill="#CEDEEF" stroke="none" stroke-width="1.7"/>
+<rect x="50" y="192" width="948" height="1048" rx="23" fill="#101820" stroke="none" stroke-width="1.7"/>
+<circle cx="86" cy="228" r="6.4" fill="#64778C"/>
+<circle cx="108" cy="228" r="6.4" fill="#64778C"/>
+<circle cx="130" cy="228" r="6.4" fill="#64778C"/>
+<text x="166" y="235" fill="#9DAFC2" font-size="21" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">Hobo   /   Bash</text>
+<text x="959" y="235" fill="#9DAFC2" font-size="20" font-weight="400" text-anchor="end" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">controller  →  fedora</text>
+<path d="M51 259H997" fill="none" stroke="#2A3947" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="86" y="307" fill="#78DBA8" font-size="24" font-weight="700" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">$</text>
+<text x="123" y="307" fill="#E6EDF3" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">hobo init gh:example/hobo-vault --create</text>
+<text x="86" y="345" fill="#9DAFC2" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">◇</text>
+<text x="123" y="345" fill="#9DAFC2" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">GitHub token     ••••••••</text>
+<text x="86" y="380" fill="#5ED9E8" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">◆</text>
+<text x="123" y="380" fill="#5ED9E8" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">Remember password?  › System keychain</text>
+<text x="86" y="415" fill="#78DBA8" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">✓</text>
+<text x="123" y="415" fill="#78DBA8" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">identity.age uploaded</text>
+<path d="M978 299h83" fill="none" stroke="#7352BA" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="978" cy="299" r="5" fill="#7352BA"/>
+<circle cx="1061" cy="299" r="21" fill="#7352BA"/>
+<text x="1061" y="306" fill="#FFFFFF" font-size="19" font-weight="600" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">01</text>
+<text x="1100" y="309" fill="#18324F" font-size="27" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">初始化身份库</text>
+<text x="1100" y="351" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">采集本机配置，使用主密码加密后</text>
+<text x="1100" y="385" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">上传到 GitHub 私有仓库。</text>
+<text x="1100" y="419" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">私钥备份需要单独选择。</text>
+<text x="86" y="484" fill="#78DBA8" font-size="24" font-weight="700" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">$</text>
+<text x="123" y="484" fill="#E6EDF3" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">hobo add fedora --proxy 17897</text>
+<text x="86" y="522" fill="#78DBA8" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">✓</text>
+<text x="123" y="522" fill="#78DBA8" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">dev@fedora   ·   Linux x86_64   ·   Bash</text>
+<text x="86" y="557" fill="#9DAFC2" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">│</text>
+<text x="123" y="557" fill="#9DAFC2" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">proxy        127.0.0.1:17897</text>
+<path d="M978 476h83" fill="none" stroke="#215FD2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="978" cy="476" r="5" fill="#215FD2"/>
+<circle cx="1061" cy="476" r="21" fill="#215FD2"/>
+<text x="1061" y="483" fill="#FFFFFF" font-size="19" font-weight="600" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">02</text>
+<text x="1100" y="486" fill="#18324F" font-size="27" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">登记开发机</text>
+<text x="1100" y="528" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">通过已有 SSH 别名检查连接。</text>
+<text x="1100" y="562" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">此时只在主力机保存登记信息。</text>
+<text x="86" y="626" fill="#78DBA8" font-size="24" font-weight="700" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">$</text>
+<text x="123" y="626" fill="#E6EDF3" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">hobo diff fedora</text>
+<text x="86" y="663" fill="#94BAFF" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">~</text>
+<text x="123" y="663" fill="#94BAFF" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">.gitconfig   .bashrc</text>
+<text x="86" y="698" fill="#94BAFF" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">+</text>
+<text x="123" y="698" fill="#94BAFF" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">.config/hobo/signing.gpg   …</text>
+<text x="86" y="740" fill="#78DBA8" font-size="24" font-weight="700" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">$</text>
+<text x="123" y="740" fill="#E6EDF3" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">hobo deploy fedora --apply</text>
+<text x="86" y="778" fill="#F3C66C" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">◆</text>
+<text x="123" y="778" fill="#F3C66C" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">Change signing settings?  [y/N]  y</text>
+<text x="86" y="814" fill="#78DBA8" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">✓</text>
+<text x="123" y="814" fill="#78DBA8" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">Git identity, signing profile and proxy configured</text>
+<path d="M978 618h83" fill="none" stroke="#215FD2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="978" cy="618" r="5" fill="#215FD2"/>
+<circle cx="1061" cy="618" r="21" fill="#215FD2"/>
+<text x="1061" y="625" fill="#FFFFFF" font-size="19" font-weight="600" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">03</text>
+<text x="1100" y="628" fill="#18324F" font-size="27" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">预览并部署</text>
+<text x="1100" y="670" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">先检查文件变更，再确认签名设置。</text>
+<text x="1100" y="704" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">远端只接收签名公钥和所需配置。</text>
+<rect x="1100" y="771" width="187" height="40" rx="11" fill="#EAF2FF" stroke="none" stroke-width="1.7"/>
+<text x="1193.5" y="798" fill="#215FD2" font-size="19" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">~  修改已有文件</text>
+<rect x="1302" y="771" width="162" height="40" rx="11" fill="#EAF2FF" stroke="none" stroke-width="1.7"/>
+<text x="1383" y="798" fill="#215FD2" font-size="19" font-weight="600" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">+  新增文件</text>
+<text x="86" y="883" fill="#78DBA8" font-size="24" font-weight="700" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">$</text>
+<text x="123" y="883" fill="#E6EDF3" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">hobo service start fedora --local-port 7897</text>
+<text x="86" y="921" fill="#78DBA8" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">✓</text>
+<text x="123" y="921" fill="#78DBA8" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">Supervisor started</text>
+<path d="M978 875h83" fill="none" stroke="#007D71" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="978" cy="875" r="5" fill="#007D71"/>
+<circle cx="1061" cy="875" r="21" fill="#007D71"/>
+<text x="1061" y="882" fill="#FFFFFF" font-size="19" font-weight="600" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">04</text>
+<text x="1100" y="885" fill="#18324F" font-size="27" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">启动常驻代理</text>
+<text x="1100" y="927" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">远端 17897 转发到本机 7897。</text>
+<text x="1100" y="961" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">关闭交互终端后，隧道继续运行。</text>
+<text x="86" y="1015" fill="#78DBA8" font-size="24" font-weight="700" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">$</text>
+<text x="123" y="1015" fill="#E6EDF3" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">hobo doctor fedora --check-proxy</text>
+<text x="86" y="1053" fill="#78DBA8" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">✓</text>
+<text x="123" y="1053" fill="#78DBA8" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">loopback_owned  true    tcp  true    https  true</text>
+<path d="M978 1007h83" fill="none" stroke="#007D71" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="978" cy="1007" r="5" fill="#007D71"/>
+<circle cx="1061" cy="1007" r="21" fill="#007D71"/>
+<text x="1061" y="1014" fill="#FFFFFF" font-size="19" font-weight="600" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">05</text>
+<text x="1100" y="1017" fill="#18324F" font-size="27" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">验证连通性</text>
+<text x="1100" y="1059" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">核对端口归属，并通过远端代理</text>
+<text x="1100" y="1093" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">向 GitHub 发起 HTTPS 请求。</text>
+<text x="86" y="1146" fill="#78DBA8" font-size="24" font-weight="700" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">$</text>
+<text x="123" y="1146" fill="#E6EDF3" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">hobo connect fedora --agent --gpg "$GPG_EXTRA"</text>
+<text x="86" y="1191" fill="#5ED9E8" font-size="23" font-weight="600" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">›</text>
+<text x="123" y="1191" fill="#5ED9E8" font-size="23" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">dev@fedora:~$ ▋</text>
+<path d="M978 1138h83" fill="none" stroke="#7352BA" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="978" cy="1138" r="5" fill="#7352BA"/>
+<circle cx="1061" cy="1138" r="21" fill="#7352BA"/>
+<text x="1061" y="1145" fill="#FFFFFF" font-size="19" font-weight="600" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">06</text>
+<text x="1100" y="1148" fill="#18324F" font-size="27" font-weight="700" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">打开授权会话</text>
+<text x="1100" y="1190" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">按需转发 SSH 和 GPG Agent。</text>
+<text x="1100" y="1224" fill="#516B87" font-size="22" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">退出后，当前会话的授权结束。</text>
+<path d="M86 450H957" fill="none" stroke="#2A3947" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M86 590H957" fill="none" stroke="#2A3947" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M86 848H957" fill="none" stroke="#2A3947" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M86 976H957" fill="none" stroke="#2A3947" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M86 1105H957" fill="none" stroke="#2A3947" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="50" y="1265" width="1500" height="88" rx="18" fill="#E9F0F9" stroke="none" stroke-width="1.7"/>
+<text x="92" y="1316" fill="#516B87" font-size="22" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">批量同步</text>
+<text x="206" y="1316" fill="#18324F" font-size="22" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">hobo sync --all</text>
+<text x="591" y="1316" fill="#516B87" font-size="22" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">还原配置</text>
+<text x="705" y="1316" fill="#18324F" font-size="22" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">hobo restore fedora</text>
+<path d="M555 1289v40" fill="none" stroke="#CEDEEF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1090" y="1316" fill="#516B87" font-size="22" font-weight="600" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">移除机器</text>
+<text x="1204" y="1316" fill="#18324F" font-size="22" font-weight="400" text-anchor="start" font-family="Cascadia Mono,Consolas,monospace" xml:space="preserve">hobo remove fedora</text>
+<path d="M1054 1289v40" fill="none" stroke="#CEDEEF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="334" y="1431" fill="#687F98" font-size="18" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" xml:space="preserve">示例已设置 GPG_EXTRA。末尾三条命令默认预览，确认变更后加 --apply 执行。</text>
+</svg>
