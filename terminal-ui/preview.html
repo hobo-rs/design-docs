@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hobo · 终端交互预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ef;color:#212828;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1050px;margin:5vh auto;padding:0 5%}header{display:flex;align-items:center;gap:14px}header b{background:#152e2d;color:#89ebd4;border-radius:10px;padding:6px 12px;font:700 21px monospace}header span{font:600 13px monospace;letter-spacing:.15em}h1{font-size:clamp(24px,4vw,36px);letter-spacing:-.04em;margin:24px 0 12px}nav,.options,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}button,label{font:inherit;cursor:pointer}button{background:transparent;color:inherit;border:1px solid #c8ceca;border-radius:7px;padding:5px 14px}button[aria-pressed=true]{background:#155c55;border-color:#155c55;color:white}button:focus-visible,input:focus-visible{outline:3px solid #3d90ee;outline-offset:3px}button:disabled{opacity:.45;cursor:default}.options{margin:14px 0 18px;gap:20px;font-size:14px}input{accent-color:#155c55}
+article{--fg:#e6edf3;--muted:#98a6b8;--a:#5ed9e8;--ok:#78dba8;--warn:#f3c66c;--err:#ff8c91;--blue:#94baff;background:#101820;color:var(--fg);border:1px solid #8884;border-radius:14px;box-shadow:0 14px 36px #1232;overflow:hidden}
+.light{background:#fff;--fg:#182433;--muted:#536779;--a:#006a77;--ok:#137449;--warn:#825400;--err:#b72431;--blue:#234ba6}
+article.mono{--a:var(--fg);--ok:var(--fg);--warn:var(--fg);--err:var(--fg);--blue:var(--fg);--muted:var(--fg)}
+.bar{padding:10px 20px;border-bottom:1px solid #8ba1ba38;display:flex;align-items:center;gap:7px;color:var(--muted);font:13px monospace}.bar i{width:9px;height:9px;border-radius:100%;background:currentColor;opacity:.55}.bar span{margin-left:12px}
+#screen{font:15px/1.7 "Cascadia Mono",Consolas,monospace;padding:22px;min-height:375px;overflow-wrap:anywhere;white-space:pre-wrap}#screen div{display:flex;gap:1ch}#screen div>span:first-child{min-width:2ch}#screen div>span:last-child{flex:1}.m{color:var(--muted)}.a{color:var(--a)}.s{color:var(--ok)}.w{color:var(--warn)}.e{color:var(--err)}.b{color:var(--blue)}.thin{max-width:435px}.thin #screen{padding:15px;font-size:14px}.time{float:right;color:var(--muted)}.thin .time{display:none}footer{margin-top:24px;justify-content:space-between}p{max-width:78ch;color:#415453}small{color:#526663}
+@media(max-width:570px){.time{display:none}#screen{padding:12px;font-size:13px}.options{gap:8px}}
+</style>
+<main>
+<header><b>&gt;_</b><span>HOBO / TERMINAL UI</span></header>
+<h1>接入远程开发机</h1>
+<nav id="steps" aria-label="选择阶段"></nav>
+<section class="options"><label><input id="light" type="checkbox"> 浅色</label><label><input id="mono" type="checkbox"> 无色</label><label><input id="thin" type="checkbox"> 窄屏</label><label><input id="still" type="checkbox"> 减少动态</label></section>
+<article id="term"><div class="bar"><i></i><i></i><i></i><span>devuser@dev · bash</span></div><div id="screen" aria-label="终端示例"></div></article>
+<footer><button id="details">展开日志 · D</button><small>本地模拟 · 无网络请求 · 不执行命令</small></footer>
+<p id="note" aria-live="polite"></p>
+</main>
+<script>
+const el=id=>document.getElementById(id), states=['选择','确认','执行中','成功','部分失败','等待授权'];
+const tips=['用 ↑↓ 移动、空格切换。焦点和勾选分别表达，敏感操作默认不选。','选中登录授权才显示额外风险确认。此处是固定示例，取消为默认项。','最近 5 行在原地刷新，按 D 展开近期日志。示例会循环演示这一步。','成功时收起过程日志，只保留已验证的结果。','失败时保留原因、相关日志和修复命令，其他已成功的步骤仍然可见。','等待本机解锁时停止动画。未获得签名不能显示已通过。'];
+const items=['Git 身份','提交和标签签名','添加 SSH 登录公钥','代理隧道'],selected=[true,true,false,false];
+const logs=['读取目标主机信息','检查 git 版本','检查公钥指纹','找到公钥','连接签名代理','已连接本机 GPG Agent','创建临时仓库','正在验证测试提交','已验证测试提交','创建测试标签','正在验证测试标签'];
+let state=2,tick=0,expanded=false,cursor=0;
+el('still').checked=matchMedia('(prefers-reduced-motion: reduce)').matches;
+states.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s;b.onclick=()=>{state=i;tick=0;expanded=false;render()};el('steps').append(b)});
+function row(mark,text,color='m'){return '<div><span class="'+color+'">'+mark+'</span><span>'+text+'</span></div>'}
+function render(){
+ [...el('steps').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===state));
+ el('term').className=['mono','light','thin'].filter(k=>el(k).checked).join(' ');
+ el('details').disabled=state!==2;el('details').textContent=expanded?'收起日志 · D':'展开日志 · D';
+ if(el('note').textContent!==tips[state])el('note').textContent=tips[state];
+ let h=row('$','hobo add dev','s')+'\n'+row('┌','<b class="a">hobo add</b>   devuser@dev')+row('│','<span class="m">example/dev-config · personal</span>')+row('│','');
+ if(state===0){
+ h+=row('◆','<b>选择要配置的项目</b>','a');
+ items.forEach((s,i)=>h+=row('│','<span class="'+(cursor===i?'a':'')+'">'+(cursor===i?'› ':'  ')+(selected[i]?'◼ ':'◻ ')+s+'</span>'));
+ h+=row('└','<span class="m">↑↓ 移动   空格切换</span>');
+ }else if(state===1){
+ h+=row('~','Git 邮箱  <span class="b">dev@example.com</span>','b')+row('+','登录公钥  ED25519 · 示例指纹省略','b')+row('!','持有对应私钥的人将能以 devuser 身份登录 dev。','w')+row('◆','<b>添加此登录公钥？</b>','a')+row('└','○ 添加   <b class="a">● 取消</b>');
+ }else{
+ h+=row('✓','Git 身份已更新<span class="time">0.3s</span>','s');
+ if(state===2){
+ const stop=el('still').checked,n=stop?11:Math.min(11,6+Math.floor(tick%72/9)),hidden=expanded?0:n-4;
+ h+=row(stop?'…':'⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏'[tick%10],'<b class="a">验证提交和标签签名</b><span class="time">2/3 · '+(stop?'等待中':(tick/10).toFixed(1)+'s')+'</span>','a');
+ if(hidden)h+=row('│','<span class="m">已隐藏 '+hidden+' 行</span>');
+ logs.slice(hidden,n).forEach((s,i)=>h+=row(i+hidden===n-1?'└':'│','<span class="m">'+s+'</span>'));
+ }else if(state===5){h+=row('!','<b class="w">等待签名授权</b>','w')+row('│','请在控制端解锁 GPG 密钥。')+row('└','已完成 1 项 · 等待本机确认')}
+ else{
+ h+=row('✓','提交和标签签名已验证<span class="time">3.2s</span>','s');
+ if(state===3)h+=row('✓','代理请求验证通过<span class="time">1.1s</span>','s')+row('│','')+row('└','<b>已完成</b>   3 项通过 · 4.6s','s');
+ else h+=row('✗','<b class="e">代理未启动</b> · 远端端口 17897 已被占用','e')+row('│','<span class="m">无法绑定 127.0.0.1:17897</span>')+row('│','已保留原有监听进程。请检查其他隧道。')+row('│','<b class="a">hobo doctor dev</b>')+row('│','')+row('└','<b>部分完成</b>   2 项通过 · 1 项失败 · 6.8s','w');
+ }}
+ el('screen').innerHTML=h;
+}
+el('details').onclick=()=>{expanded=!expanded;render()};
+document.querySelectorAll('input').forEach(e=>e.onchange=render);
+document.onkeydown=e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;
+if(state===2&&e.key.toLowerCase()==='d')el('details').click();
+if(state===0&&['ArrowUp','ArrowDown',' '].includes(e.key)&&e.target.tagName!=='INPUT'){e.preventDefault();if(e.key===' ')selected[cursor]=!selected[cursor];else cursor=(cursor+(e.key==='ArrowUp'?3:1))%4;render()}};
+render();setInterval(()=>{if(state===2&&!el('still').checked&&!document.hidden){tick++;render()}},100)
+</script></html>
