@@ -16,7 +16,9 @@
 ```text
 C:/Projects/hobo/
 ├── design-docs/
-│   └── remote-development/
+│   ├── engineering/
+│   ├── remote-development/
+│   └── terminal-ui/
 ├── skills/                  # 官方技能仓库
 └── hobo/
     ├── Cargo.toml
@@ -27,6 +29,8 @@ C:/Projects/hobo/
         ├── cli/
         └── desktop/   # 可选
 ```
+
+产品版本由 cargo-bumpp 统一管理。首版通过 GitHub Releases 分发二进制和安装脚本，详见[工程与发布](../engineering/README.md)。
 
 ## 官方技能发布计划
 

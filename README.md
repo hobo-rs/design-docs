@@ -6,6 +6,7 @@ Hobo 帮助开发者在可信主力机之间同步一套开发身份，并向多
 
 ## 设计主题
 
+- [工程与发布](engineering/README.md) · [CI](engineering/ci.md)、[GitHub Releases](engineering/release.md) 和 [Shell / PowerShell 安装](engineering/installers.md)
 - [主力机同步与身份库](remote-development/identity-sync.md) · 配置采集、GitHub 同步、age 加密和本机解锁偏好
 - [终端 UI 开发标准](terminal-ui/README.md) · 配色、交互、加载与折叠、兼容性和[离线预览](terminal-ui/preview.html)
 - [远程开发与身份管理](remote-development/README.md) · 首版目标、用户流程、架构、安全边界和验收场景
