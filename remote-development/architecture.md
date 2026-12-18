@@ -2,21 +2,23 @@
 
 [返回主题](README.md)
 
-## 三类仓库
+## 仓库分工
 
 | 仓库 | 内容 | 管理方式 |
 | --- | --- | --- |
 | design-docs | 需求、决策、协议、验收用例 | 独立 Git 仓库 |
 | 产品代码 | Rust 内核、CLI 和可选桌面端 | 一个 Cargo workspace，统一依赖和测试 |
-| 用户配置 | Git 身份、公钥、主机规则、代理端口等 | 用户自己的 GitHub 私有仓库，支持本地副本 |
+| [hobo-rs/skills](https://github.com/hobo-rs/skills) | 面向 Codex 等 AI 助手的 Hobo 官方技能 | 独立发布，待核心功能稳定后编写和验证 |
+| 用户配置 | 配置、开发机清单、公钥、age 加密身份库 | 用户自己的 GitHub 私有仓库，支持本地副本 |
 
-建议布局如下。只有 design-docs 在本次创建。代码仓库名暂用 app，目录名待定。
+产品代码和设计文档分别使用 hobo-rs/hobo 与 hobo-rs/design-docs。以下为建议布局。
 
 ```text
 C:/Projects/hobo/
 ├── design-docs/
 │   └── remote-development/
-└── app/
+├── skills/                  # 官方技能仓库
+└── hobo/
     ├── Cargo.toml
     ├── crates/
     │   ├── hobo-core/
@@ -25,6 +27,18 @@ C:/Projects/hobo/
         ├── cli/
         └── desktop/   # 可选
 ```
+
+## 官方技能发布计划
+
+待 Hobo 核心功能和 CLI 参数稳定后，在 `hobo-rs/skills` 编写 `SKILL.md`，以已发布版本的实际行为为准。覆盖主力机初始化、身份同步、开发机部署、诊断和恢复。明确哪些操作只读、哪些需要用户授权，以及如何避免将主密码、令牌或私钥写入对话和日志。
+
+技能发布后，用户可通过以下命令全局安装。技能提供 Hobo 使用指导，Hobo 二进制需要单独安装。
+
+```sh
+pnpx skills add hobo-rs/skills -g
+```
+
+发布前在干净环境验证技能发现、安装和典型任务，注明适用的 Hobo 版本。
 
 ## 模块分工
 
@@ -37,13 +51,17 @@ C:/Projects/hobo/
 
 ```mermaid
 flowchart LR
-  Repo[私有配置仓库] -->|读取配置| CLI[控制端 CLI]
+  Repo[GitHub 私有配置仓库] <-->|配置与加密身份库| CLI[主力机 A]
+  Repo <-->|配置与加密身份库| B[主力机 B]
+  B -->|按需部署配置和公钥| Dev
   CLI -->|SSH 检测、应用、验证| Dev[Linux 开发账号]
   CLI -->|注册机器| D[本机守护进程]
   D -->|独立 SSH 反向转发| Dev
   Dev -->|经隧道访问代理| Proxy[本机 Clash]
   Dev -. 授权期间请求认证或签名 .-> Agent[本机 SSH 与 GPG Agent]
 ```
+
+**主力机同步**通过 GitHub 交换加密身份库和共享配置，具体见[主力机同步与身份库](identity-sync.md)。共享设备清单不自动启动全部隧道。每个目标端口只允许一个控制端占用，遇到冲突提示当前状态，不主动抢占。
 
 **初始化**通过已有登录通道执行。首版优先在控制端生成计划，通过固定操作调用目标工具，不要求每台 Linux 机器安装常驻服务。将来需要远端辅助程序时，按目标架构选择并校验二进制。
 
@@ -81,10 +99,12 @@ flowchart LR
     "dev": {
       "sshHost": "dev",
       "profile": "personal",
-      "proxy": { "localPort": 7897, "remotePort": 17897 }
+      "proxy": { "localEndpoint": "auto", "remotePort": 17897 }
     }
   }
 }
 ```
+
+本机代理探测参考系统代理设置、HTTP_PROXY、HTTPS_PROXY、ALL_PROXY 和已知代理工具的本地配置。支持 HTTP、HTTPS 和 SOCKS5，Clash 只是其中一个来源。候选结果须验证协议和可用性，多候选时让用户选择，保留手动指定入口。同步策略与远端端口，本地地址和认证信息由各主力机单独处理。
 
 建议优先级从低到高为内置默认值、Profile、机器覆盖、显式命令参数。权限上限由控制端本地策略决定，仓库不能自行开启密钥转发或放宽授权。配置文件和引用的公钥应取自同一提交，预览和应用绑定同一快照。运行状态、令牌、Agent 套接字路径和进程号留在本地。

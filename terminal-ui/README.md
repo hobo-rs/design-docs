@@ -11,7 +11,7 @@
 ### 首次接入 · 交互中
 
 ```text
-┌  hobo add   devuser@dev
+┌  hobo deploy   devuser@dev
 │
 ◇  配置来源  example/dev-config · personal
 │
@@ -26,7 +26,7 @@
 ### 执行中 · 原地更新
 
 ```text
-┌  hobo add   devuser@dev
+┌  hobo deploy   devuser@dev
 │
 ✓  Git 身份已更新                                        0.3s
 ⠹  验证提交和标签签名                              2/3 · 3.2s
@@ -39,7 +39,7 @@
 ### 结束 · 部分完成
 
 ```text
-┌  hobo add   devuser@dev
+┌  hobo deploy   devuser@dev
 │
 ✓  Git 身份已更新
 ✓  提交和标签签名已验证

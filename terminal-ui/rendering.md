@@ -45,7 +45,7 @@ SSH 和配置仓库的输出视为不可信文本。清理 ESC、OSC、退格和
 ```json
 {
   "schema": 1,
-  "command": "add",
+  "command": "deploy",
   "status": "partial",
   "targets": [{
     "host": "dev",

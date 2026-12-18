@@ -34,7 +34,7 @@ function render(){
  el('term').className=['mono','light','thin'].filter(k=>el(k).checked).join(' ');
  el('details').disabled=state!==2;el('details').textContent=expanded?'收起日志 · D':'展开日志 · D';
  if(el('note').textContent!==tips[state])el('note').textContent=tips[state];
- let h=row('$','hobo add dev','s')+'\n'+row('┌','<b class="a">hobo add</b>   devuser@dev')+row('│','<span class="m">example/dev-config · personal</span>')+row('│','');
+ let h=row('$','hobo deploy dev','s')+'\n'+row('┌','<b class="a">hobo deploy</b>   devuser@dev')+row('│','<span class="m">example/dev-config · personal</span>')+row('│','');
  if(state===0){
  h+=row('◆','<b>选择要配置的项目</b>','a');
  items.forEach((s,i)=>h+=row('│','<span class="'+(cursor===i?'a':'')+'">'+(cursor===i?'› ':'  ')+(selected[i]?'◼ ':'◻ ')+s+'</span>'));
